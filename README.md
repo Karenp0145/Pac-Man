@@ -3,10 +3,6 @@
 A simplified version of the arcade classic **Pac-Man**, written in C with **raylib**.
 Final project of the C module, made by **Karen** and **Etienne**.
 
-## Presentation
-
-[Slides of the presentation (Google Slides)](https://docs.google.com/presentation/d/1-qQucP7IMyMP0mmIJcvDZQKJJCQAoEcB/edit?usp=sharing)
-
 ## The game
 
 Guide Pac-Man through the maze and eat all the dots to win.
